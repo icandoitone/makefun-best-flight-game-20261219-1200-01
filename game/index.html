@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Ember Post — Lantern Run</title>
+<meta name="description" content="Fly the mail seaplane Moth through eight ember rings and light the island villages before dark. A complete dusk flight game in the browser.">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #2c3e70;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #game {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    cursor: crosshair;
+    touch-action: none;
+  }
+  #fallback {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    color: #fff7e6;
+    background: linear-gradient(#2c3e70, #e8845c);
+    text-align: center;
+    padding: 24px;
+    font-size: 18px;
+    line-height: 1.55;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Ember Post — Lantern Run flight game"></canvas>
+<div id="fallback">
+  <p><strong>Ember Post — Lantern Run</strong><br>
+  This flight needs JavaScript and a canvas to take off.<br>
+  Please enable JavaScript and reload.</p>
+</div>
+<noscript><style>#fallback{display:flex}</style></noscript>
+<script src="src/config.js"></script>
+<script src="src/rng.js"></script>
+<script src="src/world.js"></script>
+<script src="src/render3d.js"></script>
+<script src="src/aircraft.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/input.js"></script>
+<script src="src/game.js"></script>
+<script src="src/scenes.js"></script>
+<script src="src/screens.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
